@@ -1,0 +1,14 @@
+scraper/.env
+scraper/*.session
+scraper/*.session-journal
+scraper/__pycache__/
+scraper/venv/
+.DS_Store
+
+# iOS / Xcode
+ios/Yavigator/Config/Secrets.xcconfig
+ios/Yavigator/Yavigator.xcodeproj/
+ios/Yavigator/.build/
+ios/Yavigator/DerivedData/
+xcuserdata/
+*.xcuserstate
